@@ -1,0 +1,17 @@
+{
+  "name": "opencaptiontranslate",
+  "version": "1.0.0",
+  "description": "OpenCaptionTranslate: Caption translation prompt pack for Claude: Hindi, Hinglish, English, timestamps locked. In simple words: paste SRT and get prompts that translate captions without breaking timing. Free open-source tool + Claude AI Video Editing ebook: earnwithskill.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "keywords": [
+    "caption translation prompt",
+    "hindi subtitles",
+    "hinglish captions claude"
+  ]
+}
